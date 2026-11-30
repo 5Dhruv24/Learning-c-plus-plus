@@ -5,7 +5,7 @@ using namespace std;
 
 int bs(vector<int> arr,int target,int l,int h ){
     while(l<=h){
-        int mid=l+(h-l)/2;
+        int mid=(l+h)/2;
         if(arr[mid]==target){
             return mid;
         }
