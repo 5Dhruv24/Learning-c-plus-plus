@@ -5,7 +5,7 @@ using namespace std;
 int  result(int arr[],int l,int h){
     int top;
     while(l<=h){
-        int mid=l+(h-l)/2;
+        int mid=(l+h)/2;
         if(l==h){
         top=arr[mid];
             break;}
